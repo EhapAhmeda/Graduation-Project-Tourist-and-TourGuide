@@ -1,0 +1,500 @@
+﻿@using Tourism.ViewModel
+@model AdminDashboardViewModel
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6a1b9a;
+            --primary-light: #9c4dcc;
+            --primary-dark: #38006b;
+            --secondary: #4a148c;
+            --accent: #ff4081;
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --bg-light: #f7fafc;
+            --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --hover-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.08);
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+            color: var(--text-dark);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+        }
+
+        .admin-header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 40px 0;
+            margin-bottom: 40px;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 10px 30px rgba(106, 27, 154, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+            .admin-header::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            }
+
+            .admin-header h1 {
+                font-weight: 700;
+                font-size: 2.8rem;
+                text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+                margin-bottom: 0.5rem;
+            }
+
+            .admin-header p {
+                font-size: 1.2rem;
+                opacity: 0.9;
+            }
+
+        .section-title {
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid var(--primary-light);
+            position: relative;
+            font-size: 1.8rem;
+        }
+
+            .section-title::after {
+                content: '';
+                position: absolute;
+                bottom: -3px;
+                left: 0;
+                width: 80px;
+                height: 3px;
+                background: var(--accent);
+            }
+
+        .dashboard-card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s ease;
+            border: none;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+            .dashboard-card::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                height: 4px;
+                background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+            }
+
+            .dashboard-card:hover {
+                transform: translateY(-8px);
+                box-shadow: var(--hover-shadow);
+            }
+
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
+            border-radius: 50%;
+            margin-bottom: 20px;
+            color: white;
+            font-size: 2rem;
+            box-shadow: 0 8px 20px rgba(106, 27, 154, 0.3);
+        }
+
+        .card-title {
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .card-value {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 10px 0;
+            line-height: 1;
+        }
+
+        .card-action {
+            color: var(--primary-light);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-top: 15px;
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.2s ease;
+        }
+
+            .card-action i {
+                margin-left: 5px;
+                transition: transform 0.2s ease;
+            }
+
+        .dashboard-card:hover .card-action {
+            color: var(--accent);
+        }
+
+            .dashboard-card:hover .card-action i {
+                transform: translateX(5px);
+            }
+
+        .section-container {
+            margin-bottom: 40px;
+        }
+
+        .navbar-custom {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            margin-bottom: 40px;
+            padding: 15px 0;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--primary) !important;
+            font-size: 1.5rem;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: var(--text-light) !important;
+            transition: all 0.2s ease;
+            border-radius: 8px;
+            margin: 0 5px;
+        }
+
+            .nav-link:hover, .nav-link.active {
+                color: var(--primary) !important;
+                background-color: rgba(106, 27, 154, 0.08);
+            }
+
+            .nav-link.logout {
+                color: var(--accent) !important;
+            }
+
+                .nav-link.logout:hover {
+                    background-color: rgba(255, 64, 129, 0.1);
+                }
+
+        .badge-count {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 700;
+            box-shadow: 0 4px 8px rgba(255, 64, 129, 0.3);
+        }
+
+        /* Increased spacing specifically for Manage Users section */
+        .manage-users-section .row {
+            gap: 2.5rem !important; /* Increased gap between cards */
+        }
+
+        .manage-users-section .col-xl-2 {
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        /* Optional: Make cards slightly smaller to accommodate more spacing */
+        .manage-users-section .dashboard-card {
+            padding: 20px;
+        }
+
+        .manage-users-section .card-icon {
+            width: 70px;
+            height: 70px;
+            font-size: 1.8rem;
+        }
+
+        .manage-users-section .card-value {
+            font-size: 2.5rem;
+        }
+
+        @@media (max-width: 768px) {
+            .admin-header h1 {
+                font-size: 2.2rem;
+            }
+
+            .card-value {
+                font-size: 2.2rem;
+            }
+
+            .card-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+
+            .manage-users-section .row {
+                gap: 2rem !important;
+            }
+        }
+
+        @@media (max-width: 576px) {
+            .manage-users-section .row {
+                gap: 1.5rem !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <div class="admin-header">
+        <div class="container">
+            <h1 class="text-center">Admin Dashboard</h1>
+            <p class="text-center mb-0">Manage all aspects of your tourism platform</p>
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <div class="container">
+
+
+        <!-- Section 1: Manage Users -->
+        <div class="section-container manage-users-section">
+            <h2 class="section-title">Manage Users</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-xl-2 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" href="#">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <h5 class="card-title">Tourists</h5>
+                            <div class="card-value">@Model.touristsCount</div>
+                            <span class="card-action">View Details <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-2 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" href="#">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <h5 class="card-title">Merchants</h5>
+                            <div class="card-value">@Model.merchantsCount</div>
+                            <span class="card-action">View Details <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-2 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" asp-action="ShowAllHotels" asp-controller="Admin" asp-route-type="Hotel">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-hotel"></i>
+                            </div>
+                            <h5 class="card-title">Hotels</h5>
+                            <div class="card-value">@Model.hotelsCount</div>
+                            <span class="card-action">View Details <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-2 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" href="#">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <h5 class="card-title">Restaurants</h5>
+                            <div class="card-value">@Model.restaurantsCount</div>
+                            <span class="card-action">View Details <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-2 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" href="#">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                            <h5 class="card-title">Tour Guides</h5>
+                            <div class="card-value">@Model.tourGuidesCount</div>
+                            <span class="card-action">View Details <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2: Verification Requests -->
+        <div class="section-container">
+            <h2 class="section-title">Verification Requests</h2>
+            <div class="row g-4">
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" asp-action="VerificationRequests" asp-controller="Admin" asp-route-type="Merchant">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <h5 class="card-title">Merchants</h5>
+                            <div class="card-value">12</div>
+                            <span class="badge-count">5</span>
+                            <span class="card-action">Review Requests <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" asp-action="VerificationRequests" asp-controller="Admin" asp-route-type="Hotel">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-hotel"></i>
+                            </div>
+                            <h5 class="card-title">Hotels</h5>
+                            <div class="card-value">8</div>
+                            <span class="badge-count">3</span>
+                            <span class="card-action">Review Requests <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" asp-action="VerificationRequests" asp-controller="Admin" asp-route-type="Restaurant">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <h5 class="card-title">Restaurants</h5>
+                            <div class="card-value">6</div>
+                            <span class="badge-count">2</span>
+                            <span class="card-action">Review Requests <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+
+
+            </div>
+        </div>
+
+        <!-- Section 3: Service Requests -->
+        <div class="section-container">
+            <h2 class="section-title">Service Requests</h2>
+            <div class="row g-4">
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" asp-action="ServiceRequests" asp-controller="Admin" asp-route-type="Merchant">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <h5 class="card-title">E-commerce</h5>
+                            <div class="card-value">24</div>
+                            <span class="badge-count">9</span>
+                            <span class="card-action">Manage Requests <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" asp-action="ServiceRequests" asp-controller="Admin" asp-route-type="Hotel">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-bed"></i>
+                            </div>
+                            <h5 class="card-title">Rooms</h5>
+                            <div class="card-value">18</div>
+                            <span class="badge-count">4</span>
+                            <span class="card-action">Manage Requests <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" asp-action="ServiceRequests" asp-controller="Admin" asp-route-type="Restaurant">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-concierge-bell"></i>
+                            </div>
+                            <h5 class="card-title">Meals</h5>
+                            <div class="card-value">14</div>
+                            <span class="badge-count">6</span>
+                            <span class="card-action">Manage Requests <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" href="#">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-route"></i>
+                            </div>
+                            <h5 class="card-title">Trips</h5>
+                            <div class="card-value">21</div>
+                            <span class="badge-count">8</span>
+                            <span class="card-action">Manage Requests <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4: Shipping -->
+        <div class="section-container">
+            <h2 class="section-title">Shipping</h2>
+            <div class="row g-4">
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <a class="text-decoration-none" asp-controller="Admin" asp-action="ShowOrders">
+                        <div class="dashboard-card">
+                            <div class="card-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h5 class="card-title">Shipping</h5>
+                            <div class="card-value">32</div>
+                            <span class="badge-count">12</span>
+                            <span class="card-action">Track Orders <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

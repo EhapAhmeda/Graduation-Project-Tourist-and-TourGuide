@@ -1,0 +1,433 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Tourism
+build_property.RootNamespace = Tourism
+build_property.ProjectDir = F:\zDEPI Graduation Project\Tourism_VIP Last Verigion\Tourism_VIP Last Verigion\Tourism\Tourism\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = F:\zDEPI Graduation Project\Tourism_VIP Last Verigion\Tourism_VIP Last Verigion\Tourism\Tourism
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/AddView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRkVmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/AdminDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5EYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/ServiceRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cU2VydmljZVJlcXVlc3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/ShowAllHotels.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cU2hvd0FsbEhvdGVscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/VerificationRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cVmVyaWZpY2F0aW9uUmVxdWVzdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/ViewMeal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cVmlld01lYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/ViewProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cVmlld1Byb2R1Y3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Admin/ViewRoomServiceRequest.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cVmlld1Jvb21TZXJ2aWNlUmVxdWVzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Hotel/AddRoom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG90ZWxcQWRkUm9vbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Hotel/EditRoom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG90ZWxcRWRpdFJvb20uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Hotel/GuestBookings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG90ZWxcR3Vlc3RCb29raW5ncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Hotel/HotelDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG90ZWxcSG90ZWxEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Hotel/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG90ZWxcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Hotel/ShowRooms.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG90ZWxcU2hvd1Jvb21zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Hotel/SignUp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG90ZWxcU2lnblVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Merchant/AddProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVyY2hhbnRcQWRkUHJvZHVjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Merchant/EditProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVyY2hhbnRcRWRpdFByb2R1Y3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Merchant/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVyY2hhbnRcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Merchant/MerchantDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVyY2hhbnRcTWVyY2hhbnREYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Merchant/SendVerificationRequest.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVyY2hhbnRcU2VuZFZlcmlmaWNhdGlvblJlcXVlc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Merchant/ShowProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVyY2hhbnRcU2hvd1Byb2R1Y3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Merchant/SignUp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWVyY2hhbnRcU2lnblVwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/AddMeal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxBZGRNZWFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/AddTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxBZGRUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/BookedTables.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxCb29rZWRUYWJsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/EditMeal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxFZGl0TWVhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/EditTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxFZGl0VGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/RestaurantDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxSZXN0YXVyYW50RGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/SendVerificationRequest.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxTZW5kVmVyaWZpY2F0aW9uUmVxdWVzdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/ShowMeals.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxTaG93TWVhbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/ShowTables.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxTaG93VGFibGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Restaurant/SignUp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVzdGF1cmFudFxTaWduVXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Shared/EcommerceLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVjb21tZXJjZUxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Shared/HotelLayOut.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEhvdGVsTGF5T3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Shared/TouristHotelLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFRvdXJpc3RIb3RlbExheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Shared/_FooterPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Gb290ZXJQYXJ0aWFsVmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Shared/_HeaderPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9IZWFkZXJQYXJ0aWFsVmlldy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourGuide/AddNewTrip.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91ckd1aWRlXEFkZE5ld1RyaXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourGuide/Orders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91ckd1aWRlXE9yZGVycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourGuide/TourGuideDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91ckd1aWRlXFRvdXJHdWlkZURhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourGuide/TourGuideRegister.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91ckd1aWRlXFRvdXJHdWlkZVJlZ2lzdGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourGuide/TripDelete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91ckd1aWRlXFRyaXBEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourGuide/TripDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91ckd1aWRlXFRyaXBEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourGuide/TripEdit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91ckd1aWRlXFRyaXBFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourGuide/ViewFullDetailsOrder.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91ckd1aWRlXFZpZXdGdWxsRGV0YWlsc09yZGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/AboutEgyptHome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxBYm91dEVneXB0SG9tZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/DesertsOases.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxEZXNlcnRzT2FzZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/DestinationsHome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxEZXN0aW5hdGlvbnNIb21lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/ExploreRegisterations.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxFeHBsb3JlUmVnaXN0ZXJhdGlvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/Geography.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxHZW9ncmFwaHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/History.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxIaXN0b3J5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/HotelRegister.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxIb3RlbFJlZ2lzdGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/LanguageCulture.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxMYW5ndWFnZUN1bHR1cmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/TheMedSea.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxUaGVNZWRTZWEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/TheNile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxUaGVOaWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/TheRedSea.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxUaGVSZWRTZWEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/ThisIsEgypt.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxUaGlzSXNFZ3lwdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourism/TouristRegister.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzbVxUb3VyaXN0UmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Balance.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxCYWxhbmNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/BookingHistory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxCb29raW5nSGlzdG9yeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/BookTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxCb29rVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/EcommerceHomePage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxFY29tbWVyY2VIb21lUGFnZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Hotel/AddRoom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxIb3RlbFxBZGRSb29tLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Hotel/EditRoom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxIb3RlbFxFZGl0Um9vbS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Hotel/GuestBookings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxIb3RlbFxHdWVzdEJvb2tpbmdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Hotel/HotelDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxIb3RlbFxIb3RlbERhc2hib2FyZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Hotel/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxIb3RlbFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Hotel/ShowRooms.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxIb3RlbFxTaG93Um9vbXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Hotel/SignUp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxIb3RlbFxTaWduVXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/MyRoomBookings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxNeVJvb21Cb29raW5ncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ProceedToCheckout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxQcm9jZWVkVG9DaGVja291dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/RestaurantHomePage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxSZXN0YXVyYW50SG9tZVBhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ShowAllHotels.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxTaG93QWxsSG90ZWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ShowAvailableRooms.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxTaG93QXZhaWxhYmxlUm9vbXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ShowOrders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxTaG93T3JkZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ShowProductsByCategory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxTaG93UHJvZHVjdHNCeUNhdGVnb3J5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ShowProductsBySearch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxTaG93UHJvZHVjdHNCeVNlYXJjaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/SignUp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxTaWduVXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ViewCart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxWaWV3Q2FydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ViewHotelDetail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxWaWV3SG90ZWxEZXRhaWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ViewMenu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxWaWV3TWVudS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ViewProduct.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxWaWV3UHJvZHVjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/ViewTables.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxWaWV3VGFibGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Tourist/_RestaurantsListPartialView.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91cmlzdFxfUmVzdGF1cmFudHNMaXN0UGFydGlhbFZpZXcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourPackages/BookingSuccess.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91clBhY2thZ2VzXEJvb2tpbmdTdWNjZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourPackages/DynamicTrip.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91clBhY2thZ2VzXER5bmFtaWNUcmlwLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourPackages/Payment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91clBhY2thZ2VzXFBheW1lbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourPackages/TouristHotelLAYOUT.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91clBhY2thZ2VzXFRvdXJpc3RIb3RlbExBWU9VVC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/TourPackages/TourPackagesHome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVG91clBhY2thZ2VzXFRvdXJQYWNrYWdlc0hvbWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[F:/zDEPI Graduation Project/Tourism_VIP Last Verigion/Tourism_VIP Last Verigion/Tourism/Tourism/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-rgvrmb8879

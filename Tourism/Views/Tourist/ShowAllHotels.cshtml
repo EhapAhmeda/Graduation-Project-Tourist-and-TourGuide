@@ -1,0 +1,205 @@
+﻿@using System.Security.Claims
+@using Microsoft.AspNetCore.Mvc.Rendering
+@model List<Tourism.Models.Hotel>
+
+@{
+    ViewData["Title"] = "Explore All Hotels";
+    Layout = "~/Views/Shared/TouristHotelLayout.cshtml";
+
+    ViewData["GovernorateList"] = new List<SelectListItem>
+    {
+        new SelectListItem { Value = "", Text = "All Governorates", Selected = true },
+        new SelectListItem { Value = "Cairo", Text = "Cairo" },
+        new SelectListItem { Value = "Giza", Text = "Giza" },
+        new SelectListItem { Value = "Alexandria", Text = "Alexandria" },
+        new SelectListItem { Value = "Luxor", Text = "Luxor" },
+        new SelectListItem { Value = "Aswan", Text = "Aswan" },
+        new SelectListItem { Value = "RedSea", Text = "Red Sea" },
+        new SelectListItem { Value = "SouthSinai", Text = "South Sinai" },
+        new SelectListItem { Value = "NorthSinai", Text = "North Sinai" },
+        new SelectListItem { Value = "Fayoum", Text = "Fayoum" },
+        new SelectListItem { Value = "Matrouh", Text = "Matrouh" },
+        new SelectListItem { Value = "Suez", Text = "Suez" },
+        new SelectListItem { Value = "PortSaid", Text = "Port Said" },
+        new SelectListItem { Value = "Ismailia", Text = "Ismailia" },
+        new SelectListItem { Value = "Qena", Text = "Qena" },
+        new SelectListItem { Value = "Sohag", Text = "Sohag" },
+        new SelectListItem { Value = "Minya", Text = "Minya" },
+        new SelectListItem { Value = "BeniSuef", Text = "Beni Suef" },
+        new SelectListItem { Value = "Asyut", Text = "Asyut" },
+        new SelectListItem { Value = "Dakahlia", Text = "Dakahlia" },
+        new SelectListItem { Value = "Sharqia", Text = "Sharqia" },
+        new SelectListItem { Value = "Gharbia", Text = "Gharbia" },
+        new SelectListItem { Value = "Beheira", Text = "Beheira" },
+        new SelectListItem { Value = "KafrElSheikh", Text = "Kafr El-Sheikh" },
+        new SelectListItem { Value = "Damietta", Text = "Damietta" },
+        new SelectListItem { Value = "NewValley", Text = "New Valley" },
+        new SelectListItem { Value = "SouthValley", Text = "South Valley" },
+        new SelectListItem { Value = "Other", Text = "Other" }
+    };
+}
+
+<style>
+    :root {
+        --primary-color: #9370db;
+        --secondary-color: #f47b9c;
+        --card-bg: #ffffff;
+    }
+
+    .themed-title {
+        text-align: center;
+        margin-top: 30px;
+        font-weight: 700;
+        background: linear-gradient(to right, var(--secondary-color), var(--primary-color));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .hotel-card {
+        border: none;
+        border-radius: 1.25rem;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s, box-shadow 0.3s;
+        background-color: var(--card-bg);
+        margin-bottom: 25px;
+    }
+
+        .hotel-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+    .card-title-custom {
+        color: var(--primary-color);
+        font-weight: 700;
+        font-size: 1.5rem;
+    }
+
+    .hotel-image {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-top-left-radius: 1.25rem;
+        border-top-right-radius: 1.25rem;
+    }
+
+    #filterForm .form-control,
+    #filterForm .form-select {
+        border-radius: 1rem;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+</style>
+
+<div class="container">
+
+    <div class="header-section text-center">
+        <h2 class="themed-title display-5 mb-4">Hotels</h2>
+
+        <form asp-controller="Tourist" asp-action="ShowAllHotels" method="get" id="filterForm" class="filter-controls mt-4 mb-5">
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label for="governorateFilter" class="form-label">Filter by Governorate</label>
+                    <select name="governorate" id="governorateFilter" class="form-select">
+                        @foreach (var item in ViewData["GovernorateList"] as List<SelectListItem>)
+                        {
+                            <option value="@item.Value" selected="@(ViewBag.CurrentGovernorate == item.Value ? "selected" : null)">
+                                @item.Text
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="searchString" class="form-label">Search by Name</label>
+                    <input type="text" name="searchString" id="searchString" class="form-control"
+                           placeholder="Search for hotel name..."
+                           value="@ViewBag.CurrentSearch">
+                </div>
+            </div>
+        </form>
+    </div>
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-info text-center mt-5">
+            No hotels match your search criteria.
+        </div>
+    }
+    else
+    {
+        <div class="row mt-5">
+            @foreach (var hotel in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <a asp-controller="Tourist"
+                       asp-action="ShowHotel"
+                       asp-route-id="@hotel.id"
+                       class="text-decoration-none">
+
+                        <div class="card hotel-card h-100">
+                            @if (hotel.pic != null)
+                            {
+                                <img src="data:image/jpeg;base64,@(Convert.ToBase64String(hotel.pic))"
+                                     alt="@hotel.name"
+                                     class="hotel-image" />
+                            }
+
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title-custom">@hotel.name</h5>
+
+                            <p class="mb-3">
+                                <span class="fw-bold text-dark">
+                                    @hotel.Governorate
+                                </span>
+                                <span class="d-block small text-muted">@hotel.address</span>
+                            </p>
+
+                            <p class="card-text small text-secondary flex-grow-1">
+                                @(hotel.description?.Length > 100
+                                                            ? hotel.description.Substring(0, 100) + "..."
+                                                            : hotel.description)
+                        </p>
+
+                                <div class="rating-display mb-3 text-warning mt-auto">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span>(4.5 / 5)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                }
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const searchInput = document.getElementById('searchString');
+            const governorateFilter = document.getElementById('governorateFilter');
+            const filterForm = document.getElementById('filterForm');
+
+            governorateFilter.addEventListener('change', function () {
+                filterForm.submit();
+            });
+
+            searchInput.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    filterForm.submit();
+                }
+            });
+
+            let searchTimeout;
+            searchInput.addEventListener('input', function () {
+                clearTimeout(searchTimeout);
+                searchTimeout = setTimeout(() => filterForm.submit(), 1500);
+            });
+        });
+    </script>
+}

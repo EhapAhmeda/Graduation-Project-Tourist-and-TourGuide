@@ -1,0 +1,1305 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\controllers\\touristcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\controllers\\touristcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\hotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\hotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\irepository\\ihotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\irepository\\ihotelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\hotel\\showrooms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\hotel\\showrooms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\hotel\\addroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\hotel\\addroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\admin\\servicerequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\admin\\servicerequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\shared\\touristhotellayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\shared\\touristhotellayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\shared\\hotellayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\shared\\hotellayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourist\\restauranthomepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourist\\restauranthomepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\shared\\_headerpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\shared\\_headerpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\migrations\\20251203171805_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\migrations\\20251203171805_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\creditcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\creditcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\relations\\touristtrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\relations\\touristtrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\tourguide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\tourguide.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\tourist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\tourist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Migrations\\20251203163227_v19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tourism\\Migrations\\20251203163227_v19.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\irepository\\iunitofwork .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\irepository\\iunitofwork .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\tourismdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\tourismdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\relations\\hotelimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\relations\\hotelimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\relations\\favouriteproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\relations\\favouriteproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\relations\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\relations\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\controllers\\restaurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\controllers\\restaurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\hotel\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\hotel\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\viewmodel\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\viewmodel\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\hotel\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\hotel\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourist\\bookinghistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourist\\bookinghistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourist\\booktable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourist\\booktable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\viewmodel\\restauranthomepageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\viewmodel\\restauranthomepageviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\touristcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\touristcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\tourguiderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\tourguiderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\irepository\\itourguiderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\irepository\\itourguiderepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\touristrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\touristrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\controllers\\tourpackagescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\controllers\\tourpackagescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\restaurant\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\restaurant\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\viewmodel\\restaurantsignupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\viewmodel\\restaurantsignupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\creditcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\creditcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\restaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\restaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\restaurant\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\restaurant\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourism\\exploreregisterations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourism\\exploreregisterations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\controllers\\tourismcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\controllers\\tourismcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\irepository\\itouristrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\irepository\\itouristrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\irepository\\itablerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\irepository\\itablerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourist\\showallhotels.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourist\\showallhotels.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourist\\viewhoteldetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourist\\viewhoteldetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourpackages\\touristhotellayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourpackages\\touristhotellayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\shared\\_footerpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\shared\\_footerpartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourpackages\\dynamictrip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourpackages\\dynamictrip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourpackages\\tourpackageshome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourpackages\\tourpackageshome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\controllers\\tourguidecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\controllers\\tourguidecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourist\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourist\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourist\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourist\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourism\\hotelregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourism\\hotelregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\relations\\verificationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\relations\\verificationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\viewmodel\\hotelsignupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\viewmodel\\hotelsignupviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\viewmodel\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\viewmodel\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\models\\paymenttripbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\models\\paymenttripbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\repository\\triprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\repository\\triprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\irepository\\itriprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\irepository\\itriprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\irepository\\itourismrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\irepository\\itourismrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourpackages\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourpackages\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\viewmodel\\tripordersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\viewmodel\\tripordersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourguide\\tourguidedashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourguide\\tourguidedashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourguide\\tripdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourguide\\tripdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourguide\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourguide\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\viewmodel\\tripdetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\viewmodel\\tripdetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|f:\\zdepi graduation project\\tourism_vip last verigion\\tourism_vip last verigion\\tourism\\tourism\\views\\tourguide\\tripedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6EA7248E-60FA-445E-B795-36D9E5588F83}|Tourism\\Tourism.csproj|solutionrelative:tourism\\views\\tourguide\\tripedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 286,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IHotelRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\IHotelRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\IRepository\\IHotelRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\IHotelRepository.cs",
+              "RelativeToolTip": "Tourism\\IRepository\\IHotelRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:11:28.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HotelRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\HotelRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\HotelRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\HotelRepository.cs",
+              "RelativeToolTip": "Tourism\\Repository\\HotelRepository.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAIA7wJYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:11:22.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShowRooms.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Hotel\\ShowRooms.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Hotel\\ShowRooms.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Hotel\\ShowRooms.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Hotel\\ShowRooms.cshtml",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAtwDQBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T00:10:08.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddRoom.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Hotel\\AddRoom.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Hotel\\AddRoom.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Hotel\\AddRoom.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Hotel\\AddRoom.cshtml",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-04T00:04:06.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HotelController.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\HotelController.cs",
+              "RelativeDocumentMoniker": "Tourism\\Controllers\\HotelController.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\HotelController.cs",
+              "RelativeToolTip": "Tourism\\Controllers\\HotelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:31:32.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Tourism\\Controllers\\AdminController.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Tourism\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAGACAAAAAAAAAAAwwIACAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T01:14:15.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Program.cs",
+              "RelativeDocumentMoniker": "Tourism\\Program.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Program.cs",
+              "RelativeToolTip": "Tourism\\Program.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAABsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T21:25:28.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TouristController.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\TouristController.cs",
+              "RelativeDocumentMoniker": "Tourism\\Controllers\\TouristController.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\TouristController.cs",
+              "RelativeToolTip": "Tourism\\Controllers\\TouristController.cs",
+              "ViewState": "AgIAAPcBAAAAAAAAAAAqwAoCAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:48:57.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceRequests.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Admin\\ServiceRequests.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Admin\\ServiceRequests.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Admin\\ServiceRequests.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Admin\\ServiceRequests.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T13:53:23.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Admin\\AdminDashboard.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Admin\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAL8BAAAAAAAAAAAswMoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T01:15:30.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HotelLayOut.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\HotelLayOut.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Shared\\HotelLayOut.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\HotelLayOut.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Shared\\HotelLayOut.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T18:04:15.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAPYBAAAAAAAAAAAAwAoCAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T19:04:36.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RestaurantHomePage.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\RestaurantHomePage.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourist\\RestaurantHomePage.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\RestaurantHomePage.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourist\\RestaurantHomePage.cshtml",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAAABYBAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T05:06:26.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TouristHotelLayout.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\TouristHotelLayout.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Shared\\TouristHotelLayout.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\TouristHotelLayout.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Shared\\TouristHotelLayout.cshtml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAALkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T03:10:53.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_HeaderPartialView.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\_HeaderPartialView.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Shared\\_HeaderPartialView.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\_HeaderPartialView.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Shared\\_HeaderPartialView.cshtml",
+              "ViewState": "AgIAADACAAAAAAAAAAAAwEQCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T01:03:56.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251203171805_v1.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Migrations\\20251203171805_v1.cs",
+              "RelativeDocumentMoniker": "Tourism\\Migrations\\20251203171805_v1.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Migrations\\20251203171805_v1.cs",
+              "RelativeToolTip": "Tourism\\Migrations\\20251203171805_v1.cs",
+              "ViewState": "AgIAAO8CAAAAAAAAAAAQwCQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T17:18:39.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TouristTrip.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\TouristTrip.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Relations\\TouristTrip.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\TouristTrip.cs",
+              "RelativeToolTip": "Tourism\\Models\\Relations\\TouristTrip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:39:23.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Image.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\Image.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Relations\\Image.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\Image.cs",
+              "RelativeToolTip": "Tourism\\Models\\Relations\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:33:04.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FavouriteProduct.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\FavouriteProduct.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Relations\\FavouriteProduct.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\FavouriteProduct.cs",
+              "RelativeToolTip": "Tourism\\Models\\Relations\\FavouriteProduct.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA4wBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:01:26.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "hotelImage.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\hotelImage.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Relations\\hotelImage.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\hotelImage.cs",
+              "RelativeToolTip": "Tourism\\Models\\Relations\\hotelImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:02:23.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20251203163227_v19.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Migrations\\20251203163227_v19.cs",
+              "RelativeDocumentMoniker": "Tourism\\Migrations\\20251203163227_v19.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Migrations\\20251203163227_v19.cs",
+              "RelativeToolTip": "Tourism\\Migrations\\20251203163227_v19.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAswHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:32:27.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\UnitOfWork.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "Tourism\\Repository\\UnitOfWork.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwDoAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:04:57.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreditCard.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\CreditCard.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\CreditCard.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\CreditCard.cs",
+              "RelativeToolTip": "Tourism\\Models\\CreditCard.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswBUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:11:32.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TourGuide.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\TourGuide.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\TourGuide.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\TourGuide.cs",
+              "RelativeToolTip": "Tourism\\Models\\TourGuide.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T17:30:00.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Tourist.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Tourist.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Tourist.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Tourist.cs",
+              "RelativeToolTip": "Tourism\\Models\\Tourist.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswBgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T13:37:34.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TourismDbContext.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\TourismDbContext.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\TourismDbContext.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\TourismDbContext.cs",
+              "RelativeToolTip": "Tourism\\Models\\TourismDbContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA6wCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:00:29.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUnitOfWork .cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\IUnitOfWork .cs",
+              "RelativeDocumentMoniker": "Tourism\\IRepository\\IUnitOfWork .cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\IUnitOfWork .cs",
+              "RelativeToolTip": "Tourism\\IRepository\\IUnitOfWork .cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA6wBkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T01:54:57.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RestaurantController.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\RestaurantController.cs",
+              "RelativeDocumentMoniker": "Tourism\\Controllers\\RestaurantController.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\RestaurantController.cs",
+              "RelativeToolTip": "Tourism\\Controllers\\RestaurantController.cs",
+              "ViewState": "AgIAABUBAAAAAAAAAAAAABUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:50:00.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Hotel\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Hotel\\SignUp.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Hotel\\SignUp.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Hotel\\SignUp.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAAM0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T05:37:36.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminDashboardViewModel.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\AdminDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Tourism\\ViewModel\\AdminDashboardViewModel.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\AdminDashboardViewModel.cs",
+              "RelativeToolTip": "Tourism\\ViewModel\\AdminDashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:06:55.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Hotel\\Login.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Hotel\\Login.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Hotel\\Login.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Hotel\\Login.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAswJYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T14:58:38.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BookingHistory.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\BookingHistory.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourist\\BookingHistory.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\BookingHistory.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourist\\BookingHistory.cshtml",
+              "ViewState": "AgIAALkBAAAAAAAAAAAowMEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T14:13:35.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BookTable.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\BookTable.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourist\\BookTable.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\BookTable.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourist\\BookTable.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T14:13:22.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RestaurantHomePageViewModel.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\RestaurantHomePageViewModel.cs",
+              "RelativeDocumentMoniker": "Tourism\\ViewModel\\RestaurantHomePageViewModel.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\RestaurantHomePageViewModel.cs",
+              "RelativeToolTip": "Tourism\\ViewModel\\RestaurantHomePageViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:03:32.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TourGuideRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\TourGuideRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\TourGuideRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\TourGuideRepository.cs",
+              "RelativeToolTip": "Tourism\\Repository\\TourGuideRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:20:24.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Restaurant.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Restaurant.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Restaurant.cs",
+              "RelativeToolTip": "Tourism\\Models\\Restaurant.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAMBcwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T05:55:14.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ITourGuideRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITourGuideRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\IRepository\\ITourGuideRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITourGuideRepository.cs",
+              "RelativeToolTip": "Tourism\\IRepository\\ITourGuideRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:17:27.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TouristCart.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\TouristCart.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\TouristCart.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\TouristCart.cs",
+              "RelativeToolTip": "Tourism\\Models\\TouristCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:59:55.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TouristRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\TouristRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\TouristRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\TouristRepository.cs",
+              "RelativeToolTip": "Tourism\\Repository\\TouristRepository.cs",
+              "ViewState": "AgIAAEQBAAAAAAAAAAAUwFIBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:31:42.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TourPackagesController .cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\TourPackagesController .cs",
+              "RelativeDocumentMoniker": "Tourism\\Controllers\\TourPackagesController .cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\TourPackagesController .cs",
+              "RelativeToolTip": "Tourism\\Controllers\\TourPackagesController .cs",
+              "ViewState": "AgIAAKkBAAAAAAAAAAAUwLYBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T00:46:26.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreditCardRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\CreditCardRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\CreditCardRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\CreditCardRepository.cs",
+              "RelativeToolTip": "Tourism\\Repository\\CreditCardRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA0AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:39:01.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RestaurantSignUpViewModel.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\RestaurantSignUpViewModel.cs",
+              "RelativeDocumentMoniker": "Tourism\\ViewModel\\RestaurantSignUpViewModel.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\RestaurantSignUpViewModel.cs",
+              "RelativeToolTip": "Tourism\\ViewModel\\RestaurantSignUpViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T12:24:07.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Restaurant\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Restaurant\\SignUp.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Restaurant\\SignUp.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Restaurant\\SignUp.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T05:30:18.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RestaurantRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\RestaurantRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\RestaurantRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\RestaurantRepository.cs",
+              "RelativeToolTip": "Tourism\\Repository\\RestaurantRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAApwBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:39:23.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Restaurant\\Login.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Restaurant\\Login.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Restaurant\\Login.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Restaurant\\Login.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T05:43:38.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TourismController.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\TourismController.cs",
+              "RelativeDocumentMoniker": "Tourism\\Controllers\\TourismController.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\TourismController.cs",
+              "RelativeToolTip": "Tourism\\Controllers\\TourismController.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAmwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:05:26.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ExploreRegisterations.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourism\\ExploreRegisterations.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourism\\ExploreRegisterations.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourism\\ExploreRegisterations.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourism\\ExploreRegisterations.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T02:23:50.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ITouristRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITouristRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\IRepository\\ITouristRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITouristRepository.cs",
+              "RelativeToolTip": "Tourism\\IRepository\\ITouristRepository.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAA3wEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:30:43.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Table.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Table.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Table.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Table.cs",
+              "RelativeToolTip": "Tourism\\Models\\Table.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:43:13.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ITableRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITableRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\IRepository\\ITableRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITableRepository.cs",
+              "RelativeToolTip": "Tourism\\IRepository\\ITableRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAD4vwcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T04:33:50.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ShowAllHotels.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\ShowAllHotels.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourist\\ShowAllHotels.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\ShowAllHotels.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourist\\ShowAllHotels.cshtml",
+              "ViewState": "AgIAALUAAAAAAAAAAAAowM0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T03:22:29.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "TouristHotelLAYOUT.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourPackages\\TouristHotelLAYOUT.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\TourPackages\\TouristHotelLAYOUT.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourPackages\\TouristHotelLAYOUT.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\TourPackages\\TouristHotelLAYOUT.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAmwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T03:38:12.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ViewHotelDetail.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\ViewHotelDetail.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourist\\ViewHotelDetail.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\ViewHotelDetail.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourist\\ViewHotelDetail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T04:11:45.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TourPackagesHome.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourPackages\\TourPackagesHome.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\TourPackages\\TourPackagesHome.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourPackages\\TourPackagesHome.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\TourPackages\\TourPackagesHome.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T01:02:25.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "_FooterPartialView.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\_FooterPartialView.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Shared\\_FooterPartialView.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Shared\\_FooterPartialView.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Shared\\_FooterPartialView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T04:06:12.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DynamicTrip.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourPackages\\DynamicTrip.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\TourPackages\\DynamicTrip.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourPackages\\DynamicTrip.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\TourPackages\\DynamicTrip.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T01:01:51.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "TourGuideController.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\TourGuideController.cs",
+              "RelativeDocumentMoniker": "Tourism\\Controllers\\TourGuideController.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\TourGuideController.cs",
+              "RelativeToolTip": "Tourism\\Controllers\\TourGuideController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:53:48.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Tourism\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Tourism\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T03:20:57.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\Login.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourist\\Login.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\Login.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourist\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T02:01:12.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Hotel.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Hotel.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Hotel.cs",
+              "RelativeToolTip": "Tourism\\Models\\Hotel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA/wAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:28:56.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourist\\SignUp.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourist\\SignUp.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourist\\SignUp.cshtml",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAAAO0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T02:01:22.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "HotelRegister.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourism\\HotelRegister.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\Tourism\\HotelRegister.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\Tourism\\HotelRegister.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\Tourism\\HotelRegister.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-03T02:21:31.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\ProductRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "Tourism\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAADwv/MAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:15:06.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\AdminRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\AdminRepository.cs",
+              "RelativeToolTip": "Tourism\\Repository\\AdminRepository.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAwwGkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:12:50.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "VerificationRequest.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\VerificationRequest.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\Relations\\VerificationRequest.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\Relations\\VerificationRequest.cs",
+              "RelativeToolTip": "Tourism\\Models\\Relations\\VerificationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:14:21.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "HotelSignUpViewModel.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\HotelSignUpViewModel.cs",
+              "RelativeDocumentMoniker": "Tourism\\ViewModel\\HotelSignUpViewModel.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\HotelSignUpViewModel.cs",
+              "RelativeToolTip": "Tourism\\ViewModel\\HotelSignUpViewModel.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAADwvzAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:06:55.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\appsettings.json",
+              "RelativeDocumentMoniker": "Tourism\\appsettings.json",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\appsettings.json",
+              "RelativeToolTip": "Tourism\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-03T02:03:16.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "PaymentViewModel.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\PaymentViewModel.cs",
+              "RelativeDocumentMoniker": "Tourism\\ViewModel\\PaymentViewModel.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\PaymentViewModel.cs",
+              "RelativeToolTip": "Tourism\\ViewModel\\PaymentViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:24:50.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "PaymentTripBooking.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\PaymentTripBooking.cs",
+              "RelativeDocumentMoniker": "Tourism\\Models\\PaymentTripBooking.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Models\\PaymentTripBooking.cs",
+              "RelativeToolTip": "Tourism\\Models\\PaymentTripBooking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:36:40.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "TripRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\TripRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\Repository\\TripRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Repository\\TripRepository.cs",
+              "RelativeToolTip": "Tourism\\Repository\\TripRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA+wDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:16:00.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ITripRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITripRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\IRepository\\ITripRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITripRepository.cs",
+              "RelativeToolTip": "Tourism\\IRepository\\ITripRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA8wC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:17:38.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ITourismRepository.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITourismRepository.cs",
+              "RelativeDocumentMoniker": "Tourism\\IRepository\\ITourismRepository.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\IRepository\\ITourismRepository.cs",
+              "RelativeToolTip": "Tourism\\IRepository\\ITourismRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T15:29:58.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Payment.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourPackages\\Payment.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\TourPackages\\Payment.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourPackages\\Payment.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\TourPackages\\Payment.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAADwv0YAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T14:53:18.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "TripOrdersViewModel.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\TripOrdersViewModel.cs",
+              "RelativeDocumentMoniker": "Tourism\\ViewModel\\TripOrdersViewModel.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\TripOrdersViewModel.cs",
+              "RelativeToolTip": "Tourism\\ViewModel\\TripOrdersViewModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:23:58.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "TourGuideDashboard.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourGuide\\TourGuideDashboard.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\TourGuide\\TourGuideDashboard.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourGuide\\TourGuideDashboard.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\TourGuide\\TourGuideDashboard.cshtml",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAIwHgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:49:31.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourGuide\\Orders.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\TourGuide\\Orders.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourGuide\\Orders.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\TourGuide\\Orders.cshtml",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T19:45:53.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "TripDetails.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourGuide\\TripDetails.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\TourGuide\\TripDetails.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourGuide\\TripDetails.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\TourGuide\\TripDetails.cshtml",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAAwJMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:50:55.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "TripDetailsVM.cs",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\TripDetailsVM.cs",
+              "RelativeDocumentMoniker": "Tourism\\ViewModel\\TripDetailsVM.cs",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\ViewModel\\TripDetailsVM.cs",
+              "RelativeToolTip": "Tourism\\ViewModel\\TripDetailsVM.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T17:32:58.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "TripEdit.cshtml",
+              "DocumentMoniker": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourGuide\\TripEdit.cshtml",
+              "RelativeDocumentMoniker": "Tourism\\Views\\TourGuide\\TripEdit.cshtml",
+              "ToolTip": "F:\\zDEPI Graduation Project\\Tourism_VIP Last Verigion\\Tourism_VIP Last Verigion\\Tourism\\Tourism\\Views\\TourGuide\\TripEdit.cshtml",
+              "RelativeToolTip": "Tourism\\Views\\TourGuide\\TripEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T17:17:25.527Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 109,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

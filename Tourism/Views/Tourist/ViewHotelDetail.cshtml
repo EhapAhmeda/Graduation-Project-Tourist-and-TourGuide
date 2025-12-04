@@ -1,0 +1,287 @@
+﻿@using Tourism.Models.Relations
+@model Tourism.Models.Hotel
+
+@{
+    ViewData["Title"] = "Hotel Details: " + Model.name;
+    // تم تفعيل Layout لضمان ظهور شريط التنقل (Navbar) في مكانه المعتاد
+    Layout = "~/Views/Shared/TouristHotelLayout.cshtml";
+    var averageRating = 4.7;
+    var totalReviews = 215;
+
+    var hotelImages = ViewBag.HotelImages as List<hotelImage> ?? new List<hotelImage>();
+
+    if (Model.pic != null && !hotelImages.Any(img => img.imageData.SequenceEqual(Model.pic)))
+    {
+        hotelImages.Insert(0, new hotelImage { id = -1, imageData = Model.pic, serviceType = "Hotel" });
+    }
+}
+
+<style>
+    /* 1. Theme Colors - (يُفضل نقلها إلى Layout) */
+    :root {
+        --primary-color: #9370db; /* Dark Purple */
+        --secondary-color: #f47b9c; /* Pink/Rose */
+        --bg-color: #f7f9fc;
+        --card-bg: #ffffff;
+        --rating-color: gold;
+    }
+
+    /* 2. Hotel Detail Card Styling */
+    .card-hotel-details {
+        border: none;
+        border-radius: 1.5rem;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        background-color: white;
+        padding: 40px;
+    }
+
+    .hotel-name {
+        color: var(--primary-color);
+        font-weight: 800;
+        margin-bottom: 5px;
+        font-size: 2.5rem;
+    }
+
+    .location-info i {
+        color: var(--secondary-color);
+    }
+
+    /* 3. Image Gallery Styling */
+    .main-image-container {
+        position: relative;
+        height: 450px;
+        border-radius: 1.25rem;
+        overflow: hidden;
+        margin-bottom: 15px;
+        border: 1px solid #eee;
+    }
+
+        .main-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+    .thumbnail-img {
+        height: 80px;
+        width: 100%;
+        object-fit: cover;
+        cursor: pointer;
+        border: 3px solid transparent;
+        transition: border-color 0.2s;
+        border-radius: 10px;
+        opacity: 0.8;
+    }
+
+        .thumbnail-img:hover, .thumbnail-img.active-thumb {
+            border-color: var(--primary-color) !important;
+            opacity: 1;
+        }
+
+    /* 4. Rating Review Card (Updated Style) */
+    .rating-review-card {
+        padding: 20px;
+        border-radius: 15px;
+        text-align: center;
+        margin-bottom: 20px;
+        background-color: var(--bg-color);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        border: 1px solid #eee;
+    }
+
+        .rating-review-card .score {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1;
+            color: var(--primary-color);
+        }
+
+        .rating-review-card .stars i {
+            color: var(--rating-color);
+            font-size: 1.5rem;
+        }
+
+    /* 5. Detail Heading */
+    .detail-heading {
+        color: var(--primary-color);
+        font-weight: 700;
+        border-left: 4px solid var(--secondary-color);
+        padding-left: 10px;
+    }
+
+    /* 6. Show Rooms Button Gradient */
+    .btn-show-rooms-custom {
+        background: linear-gradient(to right, var(--secondary-color), var(--primary-color));
+        border: none;
+        color: white;
+        font-weight: 600;
+        transition: opacity 0.3s;
+    }
+
+        .btn-show-rooms-custom:hover {
+            opacity: 0.9;
+            color: white;
+        }
+
+    /* 7. Amenities List */
+    .amenity-list {
+        list-style: none;
+        padding-left: 0;
+    }
+
+        .amenity-list li {
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+            color: #444;
+        }
+
+        .amenity-list i {
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+</style>
+
+<div class="container mt-5">
+    <div class="card card-hotel-details">
+
+        <h1 class="hotel-name">@Model.name</h1>
+        <p class="location-info fs-5" style="color: #6c757d;">
+            <i class="bi bi-geo-alt-fill me-2"></i>
+            @Model.address, @Model.Governorate, Egypt
+        </p>
+
+        <div class="row mb-5">
+            <div class="col-lg-8 col-md-12 mb-4">
+
+                <div class="main-image-container position-relative">
+                    @if (hotelImages.Any())
+                    {
+                        <img id="mainImage" class="img-fluid"
+                             src="data:image/jpeg;base64,@(Convert.ToBase64String(hotelImages.First().imageData))"
+                             alt="@Model.name main view" />
+                    }
+                    else
+                    {
+                        <div class="d-flex align-items-center justify-content-center h-100 text-muted">No Images Available</div>
+                    }
+
+                    <button id="prevBtn" class="btn btn-light position-absolute top-50 start-0 translate-middle-y ms-3 border" style="z-index: 10;"><i class="bi bi-chevron-left"></i></button>
+                    <button id="nextBtn" class="btn btn-light position-absolute top-50 end-0 translate-middle-y me-3 border" style="z-index: 10;"><i class="bi bi-chevron-right"></i></button>
+                </div>
+
+                @* Thumbnail Gallery *@
+                @if (hotelImages.Count > 1)
+                {
+                    <div class="row g-2 mt-2">
+                        @foreach (var image in hotelImages)
+                        {
+                            <div class="col-3 col-md-2">
+                                <img src="data:image/jpeg;base64,@(Convert.ToBase64String(image.imageData))"
+                                     class="thumbnail-img img-fluid"
+                                     alt="Hotel Thumbnail"
+                                     onclick="updateMainImageFromElement(this)" />
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+
+            <div class="col-lg-4 col-md-12 mb-4">
+
+                @* Rating Review Card *@
+              
+
+                <div class="card p-3 mt-4 border-0 shadow-sm">
+                    <h5 class="fw-bold text-center mb-3" style="color: #666;">Ready to book?</h5>
+                    <p class="text-center small text-muted mb-3">Prices may vary based on date and room type.</p>
+
+                    <a asp-action="ShowAvailableRooms" asp-controller="Tourist" asp-route-hotelId="@Model.id" class="btn btn-lg btn-show-rooms-custom text-white fw-bold">
+                        <i class="bi bi-calendar-check-fill me-2"></i> Show Rooms
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row">
+            <div class="col-lg-8 mb-5">
+                <h3 class="detail-heading mb-4">Hotel Description</h3>
+                <p class="fs-6 text-dark">
+                    @Model.description
+                    @if (string.IsNullOrWhiteSpace(Model.description))
+                    {
+                        <span>A full description of the hotel's amenities, atmosphere, and features will appear here.</span>
+                    }
+                </p>
+
+              
+
+            </div>
+
+         
+        </div>
+
+        <hr class="my-5" />
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const thumbnails = document.querySelectorAll(".thumbnail-img");
+            const mainImage = document.getElementById("mainImage");
+            const prevBtn = document.getElementById("prevBtn");
+            const nextBtn = document.getElementById("nextBtn");
+
+            // دالة لتحديث الصورة الرئيسية عند الضغط على الصورة المصغرة
+            window.updateMainImageFromElement = function(element) {
+                const index = Array.from(thumbnails).indexOf(element);
+                updateMainImage(index);
+            };
+
+            if (thumbnails.length === 0) {
+                if (prevBtn) prevBtn.style.display = 'none';
+                if (nextBtn) nextBtn.style.display = 'none';
+                return;
+            }
+
+            let currentIndex = 0;
+            const imageSources = Array.from(thumbnails).map(img => img.src);
+
+            function updateMainImage(index) {
+                currentIndex = index;
+                if (mainImage && imageSources[currentIndex]) {
+                    mainImage.src = imageSources[currentIndex];
+                }
+
+                // إزالة وتعيين الكلاس النشط للصورة المصغرة
+                thumbnails.forEach(t => t.classList.remove("active-thumb"));
+                if (thumbnails[currentIndex]) {
+                    thumbnails[currentIndex].classList.add("active-thumb");
+                }
+            }
+
+            prevBtn.addEventListener("click", () => {
+                const newIndex = (currentIndex - 1 + imageSources.length) % imageSources.length;
+                updateMainImage(newIndex);
+            });
+
+            nextBtn.addEventListener("click", () => {
+                const newIndex = (currentIndex + 1) % imageSources.length;
+                updateMainImage(newIndex);
+            });
+
+            // تهيئة الصورة الأولى عند التحميل
+            if (thumbnails.length > 0) {
+                updateMainImage(0);
+            }
+
+            // إخفاء أزرار التنقل إذا كانت هناك صورة واحدة أو لا توجد صور
+            if (thumbnails.length <= 1) {
+                if (prevBtn) prevBtn.style.display = 'none';
+                if (nextBtn) nextBtn.style.display = 'none';
+            }
+        });
+    </script>
+}

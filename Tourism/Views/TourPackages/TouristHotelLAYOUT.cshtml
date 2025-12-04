@@ -1,0 +1,74 @@
+﻿@using System.Security.Claims
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Explore Hotels";
+}
+
+@section Styles {
+    <style>
+        :root {
+            --primary-color: #9370db;
+            --secondary-color: #f47b9c;
+        }
+
+        .page-bg {
+            background: linear-gradient(135deg, #f5a9f3, #e5e9ec, #9370db);
+            min-height: 100vh;
+            padding-top: 70px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .themed-title {
+            text-align: center;
+            margin-top: 30px;
+            font-weight: 700;
+            background: linear-gradient(to right, var(--secondary-color), var(--primary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hotel-card {
+            border: none;
+            border-radius: 1.25rem;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+            background-color: #fff;
+        }
+
+            .hotel-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+            }
+
+        footer.footer {
+            margin-top: 40px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px 0;
+        }
+    </style>
+}
+
+<div class="page-bg">
+    <div class="container mt-4">
+        <h1 class="themed-title">Explore Hotels</h1>
+
+        <p class="text-center text-muted mb-4">Find the best hotels and book your stay.</p>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card hotel-card">
+                    <img src="https://via.placeholder.com/400x200" class="card-img-top" />
+                    <div class="card-body">
+                        <h5 class="card-title">Grand Nile Hotel</h5>
+                        <p class="text-muted">Cairo • 4 Stars • Free WiFi</p>
+                        <a asp-controller="Tourist" asp-action="ViewHotelDetail" class="btn btn-primary">View</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer text-center text-dark mt-5">
+            &copy; @DateTime.Now.Year - Tourism Explorer
+        </footer>
+    </div>
+</div>

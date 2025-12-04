@@ -1,0 +1,29 @@
+﻿@using Tourism.ViewModel
+@model List<ProductViewModel>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Product Name</th>
+            <th>Amount</th>
+            <th>Order Date</th>
+            <th>Arrival Date</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    <a href="#">@item.name</a>
+                </td>
+                <td>@item.count</td>
+                <td>@item.orderDate</td>
+                <td>@item.deliveryDate</td>
+                <td>@item.status</td>
+            </tr>
+        }
+    </tbody>
+</table>

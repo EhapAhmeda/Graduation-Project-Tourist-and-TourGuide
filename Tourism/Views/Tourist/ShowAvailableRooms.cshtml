@@ -1,0 +1,362 @@
+﻿@using Tourism.ViewModel
+@using Tourism.Models
+@inject Tourism.IRepository.IHotelRepository _hotelRepository
+@model BookingProcessViewModel
+@{
+    ViewData["Title"] = $"Booking at {Model.HotelName}";
+    Layout = "~/Views/Shared/TouristHotelLayout.cshtml";
+    var selectedRoomType = Model.AvailableRoomTypes?.FirstOrDefault(rt => rt.id == Model.SelectedRoomTypeId);
+    bool roomsFound = Model.AvailableRoomTypes != null && Model.AvailableRoomTypes.Any();
+}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+
+<style>
+    :root {
+        --primary-color: #9370db; /* البنفسجي */
+        --secondary-color: #f47b9c; /* الوردي */
+        --bg-color: #f7f9fc;
+        --card-bg: #ffffff;
+    }
+
+    body {
+        background-color: var(--bg-color);
+    }
+
+    .card-header-custom {
+        background-color: var(--primary-color);
+        color: white;
+        font-weight: 600;
+        border-radius: 0.75rem 0.75rem 0 0;
+    }
+
+    .card {
+        border: none;
+        border-radius: 0.75rem;
+        box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
+    }
+
+    .room-card {
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+        .room-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.15);
+        }
+
+    .btn-submit-search {
+        background-color: var(--secondary-color);
+        border-color: var(--secondary-color);
+        color: white;
+        font-weight: 600;
+    }
+
+        .btn-submit-search:hover {
+            background-color: #e66a8c; /* Darker secondary color */
+            border-color: #e66a8c;
+            color: white;
+        }
+
+    /* 🔑 التعديل على تنسيق الكاروسيل لعرض الصور بكبر */
+    .carousel-inner {
+        border-radius: 0.75rem 0.75rem 0 0 !important; /* للحفاظ على زوايا الكارد */
+    }
+
+    .carousel-item img {
+        height: 300px; /* تم زيادة الارتفاع لتبدو الصورة أكبر */
+        width: 100%; /* لعرض الصورة بعرض الكارد بالكامل */
+        object-fit: cover; /* لضمان تغطية الصورة للمساحة دون تشوه */
+    }
+</style>
+
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+
+            <h2 class="text-center fw-bold mb-4 text-primary">
+                <i class="bi bi-calendar-check me-2"></i> Book Your Stay at @Model.HotelName
+            </h2>
+
+            @* Success/Error Messages *@
+            @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    <i class="bi bi-check-circle-fill me-2"></i> @TempData["SuccessMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            }
+            @if (TempData["ErrorMessage"] != null)
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i> @TempData["ErrorMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            }
+            @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i> @Model.ErrorMessage
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            }
+
+            @* 🔑 الفورم الأول: البحث عن الغرف المتاحة - يستهدف SearchAvailableRooms *@
+            <div class="card mb-5">
+                <div class="card-header card-header-custom text-center">
+                    Search for Available Rooms
+                </div>
+                <div class="card-body p-4">
+                    <form asp-controller="Tourist" asp-action="SearchAvailableRooms" method="post" class="row g-3 align-items-end">
+
+                        <input type="hidden" asp-for="HotelId" />
+                        <input type="hidden" asp-for="HotelName" />
+
+                        <div class="col-md-3">
+                            <label asp-for="CheckInDate" class="form-label">Check-In Date</label>
+                            <input asp-for="CheckInDate" type="date" class="form-control" />
+                            <span asp-validation-for="CheckInDate" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-3">
+                            <label asp-for="CheckOutDate" class="form-label">Check-Out Date</label>
+                            <input asp-for="CheckOutDate" type="date" class="form-control" />
+                            <span asp-validation-for="CheckOutDate" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-2">
+                            <label asp-for="RequiredRoomsCount" class="form-label">Rooms</label>
+                            <input asp-for="RequiredRoomsCount" class="form-control" type="number" />
+                            <span asp-validation-for="RequiredRoomsCount" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-2">
+                            <label asp-for="RequiredCapacity" class="form-label">Min Capacity</label>
+                            <input asp-for="RequiredCapacity" class="form-control" type="number" />
+                            <span asp-validation-for="RequiredCapacity" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-2 d-grid">
+                            <button type="submit" class="btn btn-submit-search">
+                                <i class="bi bi-search me-1"></i> Search
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            @* بطاقة عرض النتائج *@
+            @if (Model.AvailableRoomTypes != null)
+            {
+                <div class="card mt-5">
+                    <div class="card-header card-header-custom">
+                        <i class="bi bi-list-check me-2"></i> Available Room Types for Your Search
+                    </div>
+                    <div class="card-body p-4">
+
+                        @if (roomsFound)
+                        {
+                            <h5 class="fw-bold mb-4 @(Model.SelectedRoomTypeId.HasValue ? "text-success" : "text-info")">
+                                <i class="bi bi-check-circle-fill me-1"></i> @Model.AvailableRoomTypes.Count() room type(s) available.
+                                @if (!Model.SelectedRoomTypeId.HasValue)
+                                {
+                                    <span class="text-muted small ms-2">(Please select a room type below to proceed)</span>
+                                }
+                            </h5>
+
+                            <div class="row g-4">
+                                @foreach (var roomType in Model.AvailableRoomTypes)
+                                {
+                                    bool isSelected = roomType.id == Model.SelectedRoomTypeId;
+                                    double totalCost = roomType.cost * Model.RequiredRoomsCount * Model.TotalNights;
+
+                                    <div class="col-lg-6">
+                                        @* إزالة الـ border-radius من الكارد الرئيسي لتجنب تعارض الستايل مع الكاروسيل *@
+                                        <div class="card h-100 room-card @(isSelected ? "border-success border-3 shadow-lg" : "border")" style="border-radius: 0.75rem;"> 
+                                            @{
+                                                var imageIds = _hotelRepository.GetRoomImageIds(roomType.id);
+                                                var carouselId = $"carousel_{roomType.id}"; // ID فريد لكل كاروسيل
+                                            }
+
+                                            @* ======== 🔑 تم إضافة الكاروسيل لعرض الصور بعرض كامل ======== *@
+                                            @if (imageIds.Any())
+                                            {
+                                                <div id="@carouselId" class="carousel slide" data-bs-ride="carousel">
+                                                    <div class="carousel-inner">
+                                                        @{
+                                                            int index = 0;
+                                                        }
+                                                        @foreach (var imageId in imageIds)
+                                                        {
+                                                            <div class="carousel-item @(index == 0 ? "active" : "")">
+                                                                <img src="@Url.Action("GetImage", "Hotel", new { imageId = imageId })"
+                                                                     alt="Room Image @(index + 1)"
+                                                                     class="d-block w-100" />
+                                                            </div>
+                                                            index++;
+                                                        }
+                                                    </div>
+
+                                                    @if (imageIds.Count() > 1)
+                                                    {
+                                                        <button class="carousel-control-prev" type="button" data-bs-target="#@carouselId" data-bs-slide="prev">
+                                                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                                            <span class="visually-hidden">Previous</span>
+                                                        </button>
+                                                        <button class="carousel-control-next" type="button" data-bs-target="#@carouselId" data-bs-slide="next">
+                                                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                                            <span class="visually-hidden">Next</span>
+                                                        </button>
+                                                    }
+                                                </div>
+                                            }
+                                            else
+                                            {
+                                                <img src="https://via.placeholder.com/600x300.png?text=No+Image+Available"
+                                                     alt="No Image"
+                                                     class="room-image rounded-top" style="height: 300px; width: 100%; object-fit: cover;" />
+                                            }
+                                            @* ============================================================= *@
+
+                                            <div class="card-body">
+                                                <h5 class="card-title fw-bold @(isSelected ? "text-success" : "text-primary")">
+                                                    @if (isSelected)
+                                                    {
+                                                        <i class="bi bi-check-circle-fill me-1"></i>
+                                                    }
+                                                    Room for @roomType.numberOfMembers Guests
+                                                </h5>
+                                                <p class="card-text text-muted">
+                                                    <i class="bi bi-currency-dollar me-1"></i> Price per room per night: **@roomType.cost.ToString("N2")**
+                                                </p>
+                                                <ul class="list-unstyled mb-3">
+                                                    <li>
+                                                        <i class="bi bi-people-fill me-1"></i> Maximum Capacity: **@roomType.numberOfMembers** members
+                                                    </li>
+                                                    <li>
+                                                        <i class="bi bi-moon-fill me-1"></i> Total Nights: **@Model.TotalNights**
+                                                    </li>
+                                                </ul>
+
+                                                <h4 class="fw-bold mt-3 @(isSelected ? "text-success" : "text-dark")">
+                                                    Total Price: $@totalCost.ToString("N2")
+                                                </h4>
+
+                                                @* ======== منطق الاختيار اليدوي ======== *@
+                                                @if (!isSelected)
+                                                {
+                                                    // نموذج لإعادة إرسال بيانات البحث بالإضافة إلى نوع الغرفة المختار
+                                                    <form asp-controller="Tourist" asp-action="SearchAvailableRooms" method="post" style="display:inline;">
+                                                        <input type="hidden" asp-for="HotelId" />
+                                                        <input type="hidden" asp-for="CheckInDate" />
+                                                        <input type="hidden" asp-for="CheckOutDate" />
+                                                        <input type="hidden" asp-for="RequiredRoomsCount" />
+                                                        <input type="hidden" asp-for="RequiredCapacity" />
+                                                        <input type="hidden" name="SelectedRoomTypeId" value="@roomType.id" /> @* الحقل الذي يحدد نوع الغرفة *@
+
+                                                        <button type="submit" class="btn btn-primary mt-2">
+                                                            <i class="bi bi-hand-index-thumb me-1"></i> Select This Room Type
+                                                        </button>
+                                                    </form>
+                                                }
+                                                else
+                                                {
+                                                    <span class="badge bg-success fs-6 mt-2">
+                                                        <i class="bi bi-check-circle-fill"></i> Selected Room Type
+                                                    </span>
+                                                    
+                                                
+                                                    <form asp-controller="Tourist" asp-action="SearchAvailableRooms" method="post" style="display:inline; margin-left: 10px;">
+                                                        <input type="hidden" asp-for="HotelId" />
+                                                        <input type="hidden" asp-for="CheckInDate" />
+                                                        <input type="hidden" asp-for="CheckOutDate" />
+                                                        <input type="hidden" asp-for="RequiredRoomsCount" />
+                                                        <input type="hidden" asp-for="RequiredCapacity" />
+                                                     
+                                                        <input type="hidden" name="SelectedRoomTypeId" value="" /> 
+
+                                                        <button type="submit" class="btn btn-sm btn-outline-danger mt-2">
+                                                            <i class="bi bi-x-circle"></i> Deselect
+                                                        </button>
+                                                    </form>
+                                                }
+                                                @* ========================================== *@
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="alert alert-info text-center" role="alert">
+                                <i class="bi bi-info-circle-fill me-2"></i> No room types matched your criteria for the selected dates.
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                @* Final Booking/Payment Section (Only shown if rooms are found AND a room type is selected) *@
+                @if (roomsFound && Model.TotalPrice.HasValue && Model.TotalPrice > 0 && Model.SelectedRoomTypeId.HasValue)
+                {
+                    <div class="card mt-4 p-4 text-center border-success shadow-sm">
+                        <h4 class="fw-bold text-success mb-3">
+                            Your Booking Summary:
+                        </h4>
+                        <p class="lead fw-semibold">
+                            Booking **@Model.RequiredRoomsCount** room(s) for **@Model.TotalNights** night(s)
+                            (Check-in: @Model.CheckInDate.ToShortDateString() - Check-out: @Model.CheckOutDate.ToShortDateString())
+                        </p>
+                        <h3 class="fw-bolder text-danger mb-4">
+                            Total Cost: $@Model.TotalPrice.Value.ToString("N2")
+                        </h3>
+
+                        @* التعديل: استخدام المتغير selectedRoomType في ملخص الحجز *@
+                        @if (selectedRoomType != null)
+                        {
+                            <p class="text-muted small">
+                                (For @Model.RequiredRoomsCount rooms of the type with @selectedRoomType.numberOfMembers members at $@selectedRoomType.cost per night)
+                            </p>
+                        }
+
+                        <hr />
+
+                        @* 🔑 الفورم الثاني: تأكيد الحجز والدفع - يستهدف ConfirmBookingAndPay *@
+                        <form asp-controller="Tourist" asp-action="ConfirmBookingAndPay" method="post" onsubmit="return confirm('Are you sure you want to confirm this booking and pay $@Model.TotalPrice.Value.ToString("N2")?');">
+
+                            @* حقول مخفية لتمرير البيانات المطلوبة لعملية الدفع *@
+                            <input type="hidden" asp-for="HotelId" />
+                            <input type="hidden" asp-for="CheckInDate" />
+                            <input type="hidden" asp-for="CheckOutDate" />
+                            <input type="hidden" asp-for="RequiredCapacity" />
+                            <input type="hidden" asp-for="RequiredRoomsCount" />
+                            <input type="hidden" asp-for="TotalPrice" />
+                            <input type="hidden" asp-for="SelectedRoomTypeId" />
+
+                            <p class="text-danger small">
+                                * Clicking 'Confirm Booking and Pay' will deduct the total amount from your account balance.
+                            </p>
+
+                            <div class="text-center mt-4">
+                                <button type="submit" class="btn btn-success btn-lg w-75">
+                                    <i class="bi bi-credit-card-fill"></i> Confirm Booking and Pay
+                                </button>
+                            </div>
+                        </form>
+
+                    </div>
+                }
+           
+            @* نهاية بطاقة النتائج *@
+
+            <div class="text-center mt-5">
+                <a asp-controller="Tourist" asp-action="ShowAllHotels" class="btn btn-outline-secondary">
+                    <i class="bi bi-arrow-left"></i> Back to All Hotels
+                </a>
+            </div>
+
+        
+  
+
+}
